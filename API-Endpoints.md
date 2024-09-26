@@ -1,4 +1,4 @@
-# Task Management (ToDo) API Documentation
+# API Documentation
 
 This documentation describes the endpoints for the Task Management API, which is designed to handle tasks within a system. Each endpoint is part of the `/api/tasks` base URL and performs CRUD (Create, Read, Update, Delete) operations on tasks.
 
