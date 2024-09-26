@@ -83,4 +83,37 @@ This documentation describes the endpoints for the Task Management API, which is
 }
 ```
 
+## 4. Update Task By ID
+
+- **Endpoint**: `/api/tasks/{id}`
+- **Method**: `PUT`
+- **Description**: Updates an existing task by its ID.
+- **Path Parameter**:
+  - `id`: ID of the task to update (required).
+- **Request Body**:
+```json
+{
+  "title": "Updated Task Title",
+  "description": "Updated task description",
+  "priority": "HIGH",
+  "completed": true
+}
+```
+
+- **Response**:
+  - `201 CREATED`: Task successfully created. 
+  - `404 NOT FOUND`: Could not create the task.
+
+```json
+{
+  "id": 1,
+  "title": "Updated Task Title",
+  "description": "Updated task description",
+  "priority": "HIGH",
+  "completed": true
+}
+
+```
+
+
 
