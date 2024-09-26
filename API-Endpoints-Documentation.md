@@ -1,4 +1,4 @@
-# Task Management API Documentation
+# Task Management (ToDo) API Documentation
 
 This documentation describes the endpoints for the Task Management API, which is designed to handle tasks within a system. Each endpoint is part of the `/api/tasks` base URL and performs CRUD (Create, Read, Update, Delete) operations on tasks.
 
@@ -31,3 +31,56 @@ This documentation describes the endpoints for the Task Management API, which is
     "completed": true
   }
 ]
+```
+
+## 2. Get Task By ID
+
+- **Endpoint**: `/api/tasks/{id}`
+- **Method**: `GET`
+- **Description**: Retrieves details of a specific task by its ID.
+- **Path Parameter**:
+  - `id`: ID of the task (required).
+- **Response**:
+  - `200 OK`: Returns the task details.
+  - `404 NOT FOUND`: Task with the given ID does not exist.
+  
+### Example Response:
+```json
+{
+  "id": 1,
+  "title": "Task One",
+  "description": "First task",
+  "priority": "HIGH",
+  "completed": false
+}
+```
+
+## 3. Create a Task
+
+- **Endpoint**: `/api/tasks`
+- **Method**: `POST`
+- **Description**: Creates a new task.
+- **Request Body**:
+```json
+{
+  "title": "Task Three",
+  "description": "Third task",
+  "priority": "MEDIUM",
+  "completed": false
+}
+```
+- **Response**:
+  - `201 CREATED`: Task successfully created. 
+  - `404 NOT FOUND`: Could not create the task.
+
+```json
+{
+  "id": 3,
+  "title": "Task Three",
+  "description": "Third task",
+  "priority": "MEDIUM",
+  "completed": false
+}
+```
+
+
